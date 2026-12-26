@@ -1,0 +1,2 @@
+term,estimate,ci_low,ci_high,p_value
+"difference in night orders per user, change per week",-0.0033746596603886044,-0.004253899145466727,-0.0024954201753104813,5.3676753137529874e-14
